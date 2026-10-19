@@ -39,9 +39,9 @@ AI therapeutic writing for iOS. Combines CBT, DBT & ACT with AI-guided prompts, 
 [![Telegram](https://img.shields.io/badge/Subscribe_on_Telegram-@airingchannel-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/airingchannel)
 
 <!-- CHANNEL_START -->
-- [分享一个我的 Personal Agent 用法Apple Watch 7x24 小时录音...](https://t.me/airingchannel/1363) <sub>10.07</sub>
-- [👋 第二期《AI 趋势周刊》更新了。  本期封面：Opus 5.5，把代码拍成电影。  这...](https://t.me/airingchannel/1362) <sub>10.06</sub>
-- [看过给阿嬷的情书](https://t.me/airingchannel/1361) <sub>10.03</sub>
+- [我的云端 Agent 开始给 Mac mini 上的 Agent 派活了。Grok Bot...](https://t.me/airingchannel/1366) <sub>10.17</sub>
+- [Duo 还挺容易抢的，23 号现场取货](https://t.me/airingchannel/1365) <sub>10.16</sub>
+- [Channel photo updated](https://t.me/airingchannel/1364) <sub>10.15</sub>
 <!-- CHANNEL_END -->
 
 <div align="right"><a href="https://ursb.me">→ ursb.me</a></div>
