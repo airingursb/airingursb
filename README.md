@@ -21,7 +21,7 @@ AI therapeutic writing for iOS. Combines CBT, DBT & ACT with AI-guided prompts, 
 ### Latest Posts
 
 <!-- POSTS_START -->
-- [Monthly #36: A Beginning](https://ursb.me/en/posts/weekly-36/) <sub>2026.09</sub>
+- [Weekly #36: A Beginning](https://ursb.me/en/posts/weekly-36/) <sub>2026.09</sub>
 - [After AI Takes Everything](https://ursb.me/en/posts/after-ai-takes-everything/) <sub>2026.06</sub>
 - [Weekly #35: Vibe Coding Weekends with Professor Claude](https://ursb.me/en/posts/weekly-35/) <sub>2026.05</sub>
 <!-- POSTS_END -->
