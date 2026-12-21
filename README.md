@@ -39,9 +39,9 @@ AI therapeutic writing for iOS. Combines CBT, DBT & ACT with AI-guided prompts, 
 [![Telegram](https://img.shields.io/badge/Subscribe_on_Telegram-@airingchannel-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/airingchannel)
 
 <!-- CHANNEL_START -->
+- [做了个应用，静默收集各种类型的个人 Context，提供 CLI/MCP 供给 Agent...](https://t.me/airingchannel/1374) <sub>12.19</sub>
 - [MoFlow 2.1 上线啦每天写几句，收获一页四格漫画✨写日记最难的不是写，是坚持😮‍💨...](https://t.me/airingchannel/1367) <sub>12.03</sub>
 - [我的云端 Agent 开始给 Mac mini 上的 Agent 派活了。Grok Bot...](https://t.me/airingchannel/1366) <sub>10.17</sub>
-- [Duo 还挺容易抢的，23 号现场取货](https://t.me/airingchannel/1365) <sub>10.16</sub>
 <!-- CHANNEL_END -->
 
 <div align="right"><a href="https://ursb.me">→ ursb.me</a></div>
